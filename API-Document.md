@@ -1,8 +1,8 @@
 # API Document
 ![image](https://user-images.githubusercontent.com/55127200/185041815-03058b7c-f8c0-457b-9e68-d312a5c685bf.png)
 ![image](https://user-images.githubusercontent.com/55127200/185041855-b4d1ed33-7835-43c4-8b4a-0995b104e478.png)
-![image](https://user-images.githubusercontent.com/55127200/185041936-7f7a09e4-e8a0-41d5-a853-648b274f2d85.png)
-![image](https://user-images.githubusercontent.com/55127200/185041976-57bdda5a-549f-4567-9d4a-345c639bfe38.png)
+![image](https://user-images.githubusercontent.com/55127200/185042932-5e229f7c-e964-42cf-bdf4-b6469def963b.png)
+![image](https://user-images.githubusercontent.com/55127200/185042871-6ae37fc4-235a-4fc7-a1f9-22c1aad4e622.png)
 ![image](https://user-images.githubusercontent.com/55127200/185041992-a73e0298-7374-48b1-9fe8-d9bfc0873978.png)
 ![image](https://user-images.githubusercontent.com/55127200/185042454-ddfe3989-3c53-4d99-b21b-e26823c86f00.png)
 ![image](https://user-images.githubusercontent.com/55127200/185042484-ffd2c68e-f8df-4e6c-a4b7-bd0db3220880.png)
